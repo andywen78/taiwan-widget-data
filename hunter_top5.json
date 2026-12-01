@@ -1,6 +1,64 @@
 {
-  "generated_at": "2026-11-27T21:01:22+08:00",
+  "generated_at": "2026-12-01T21:01:38+08:00",
   "source": "launch-hunter",
-  "signal_date": "2026-11-27",
-  "top5": []
+  "signal_date": "2026-12-01",
+  "top5": [
+    {
+      "rank": 1,
+      "code": "6140",
+      "name": "訊達",
+      "close": 34.8,
+      "chg": 0.0995,
+      "vr20": 1.51,
+      "chg60": 1.0531,
+      "pct_b": 0.882,
+      "score_v2": 4.77,
+      "ma60": 23.0,
+      "stop_15pct": 29.58,
+      "lock_30": 45.24,
+      "lock_75": 60.9,
+      "lock_170": 93.96,
+      "gap_threshold_pct": 1.5,
+      "gap_trigger_price": 35.32,
+      "risk_tag": "最不過熱"
+    },
+    {
+      "rank": 2,
+      "code": "7765",
+      "name": "中華資安",
+      "close": 338.0,
+      "chg": 0.0974,
+      "vr20": 2.21,
+      "chg60": 0.5123,
+      "pct_b": 1.053,
+      "score_v2": 3.17,
+      "ma60": 246.34,
+      "stop_15pct": 287.3,
+      "lock_30": 439.4,
+      "lock_75": 591.5,
+      "lock_170": 912.6,
+      "gap_threshold_pct": 3.5,
+      "gap_trigger_price": 349.83,
+      "risk_tag": "短期過熱"
+    },
+    {
+      "rank": 3,
+      "code": "2355",
+      "name": "敬鵬",
+      "close": 71.6,
+      "chg": 0.0998,
+      "vr20": 1.66,
+      "chg60": 0.6199,
+      "pct_b": 1.097,
+      "score_v2": 1.71,
+      "ma60": 49.3,
+      "stop_15pct": 60.86,
+      "lock_30": 93.08,
+      "lock_75": 125.3,
+      "lock_170": 193.32,
+      "gap_threshold_pct": 2.5,
+      "gap_trigger_price": 73.39,
+      "risk_tag": "短期過熱"
+    }
+  ]
 }
