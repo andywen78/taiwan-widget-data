@@ -1,26 +1,26 @@
 {
-  "generated_at": "2026-12-02T21:01:48+08:00",
+  "generated_at": "2026-12-03T21:01:18+08:00",
   "source": "launch-hunter",
-  "signal_date": "2026-12-02",
+  "signal_date": "2026-12-03",
   "top5": [
     {
       "rank": 1,
-      "code": "6140",
-      "name": "訊達",
-      "close": 38.25,
-      "chg": 0.0991,
-      "vr20": 3.55,
-      "chg60": 1.2836,
-      "pct_b": 1.01,
-      "score_v2": 6.69,
-      "ma60": 23.35,
-      "stop_15pct": 32.51,
-      "lock_30": 49.73,
-      "lock_75": 66.94,
-      "lock_170": 103.28,
+      "code": "2355",
+      "name": "敬鵬",
+      "close": 76.7,
+      "chg": 0.0989,
+      "vr20": 1.86,
+      "chg60": 0.8327,
+      "pct_b": 1.087,
+      "score_v2": 2.08,
+      "ma60": 50.31,
+      "stop_15pct": 65.2,
+      "lock_30": 99.71,
+      "lock_75": 134.22,
+      "lock_170": 207.09,
       "gap_threshold_pct": 1.5,
-      "gap_trigger_price": 38.82,
-      "risk_tag": "量爆突破"
+      "gap_trigger_price": 77.85,
+      "risk_tag": "短期過熱"
     }
   ]
 }
