@@ -1,6 +1,26 @@
 {
-  "generated_at": "2026-12-08T21:01:29+08:00",
+  "generated_at": "2026-12-09T21:02:26+08:00",
   "source": "launch-hunter",
-  "signal_date": "2026-12-08",
-  "top5": []
+  "signal_date": "2026-12-09",
+  "top5": [
+    {
+      "rank": 1,
+      "code": "5490",
+      "name": "同亨",
+      "close": 39.3,
+      "chg": 0.0797,
+      "vr20": 7.26,
+      "chg60": 0.5203,
+      "pct_b": 1.161,
+      "score_v2": 2.25,
+      "ma60": 26.25,
+      "stop_15pct": 33.4,
+      "lock_30": 51.09,
+      "lock_75": 68.77,
+      "lock_170": 106.11,
+      "gap_threshold_pct": 2.0,
+      "gap_trigger_price": 40.09,
+      "risk_tag": "短期過熱"
+    }
+  ]
 }
