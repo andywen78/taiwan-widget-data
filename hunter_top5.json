@@ -1,6 +1,45 @@
 {
-  "generated_at": "2026-12-30T21:02:06+08:00",
+  "generated_at": "2026-12-31T21:01:50+08:00",
   "source": "launch-hunter",
-  "signal_date": "2026-12-30",
-  "top5": []
+  "signal_date": "2026-12-31",
+  "top5": [
+    {
+      "rank": 1,
+      "code": "7714",
+      "name": "創泓科技",
+      "close": 282.0,
+      "chg": 0.0994,
+      "vr20": 1.77,
+      "chg60": 0.6491,
+      "pct_b": 0.991,
+      "score_v2": 3.67,
+      "ma60": 171.85,
+      "stop_15pct": 239.7,
+      "lock_30": 366.6,
+      "lock_75": 493.5,
+      "lock_170": 761.4,
+      "gap_threshold_pct": 4.5,
+      "gap_trigger_price": 294.69,
+      "risk_tag": "中性"
+    },
+    {
+      "rank": 2,
+      "code": "2480",
+      "name": "敦陽科",
+      "close": 255.5,
+      "chg": 0.0989,
+      "vr20": 8.91,
+      "chg60": 0.582,
+      "pct_b": 1.301,
+      "score_v2": 0.0,
+      "ma60": 186.26,
+      "stop_15pct": 217.17,
+      "lock_30": 332.15,
+      "lock_75": 447.12,
+      "lock_170": 689.85,
+      "gap_threshold_pct": 2.0,
+      "gap_trigger_price": 260.61,
+      "risk_tag": "過熱避開"
+    }
+  ]
 }
